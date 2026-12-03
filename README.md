@@ -57,6 +57,8 @@ The `result` job aggregates the outcome into a single status that is convenient 
 
 Each reusable workflow is also callable on its own via `workflow_call` if you only want a subset.
 
+`oxfmt.yaml` and `oxlint.yaml` run the version your `mise.toml` pins as `"npm:oxfmt"` / `"npm:oxlint"` (an exact `x.y.z` string), so CI matches your local tool; otherwise they use the version pinned in the workflow.
+
 ## Tooling
 
 Tool versions are pinned and managed with [mise](https://mise.jdx.dev/) (see `mise.toml` / `mise.lock`). Most tools are installed through [aqua](https://aquaproj.github.io/); `oxlint` and `oxfmt` use the npm backend. `mise` settings enable `locked` installs and a `minimum_release_age` to avoid pulling brand-new releases.

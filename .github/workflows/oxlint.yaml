@@ -20,6 +20,10 @@ jobs:
         with:
           persist-credentials: false
       - name: Run oxlint
-        # Run on the runner's preinstalled Node rather than through mise: mise would read
-        # the caller's mise.toml, and a pinned node there blocks installing the npm tool.
-        run: npx --yes "${TOOL#npm:}"
+        # Only the version is read from the caller's mise.toml; mise itself is not run
+        # because a node pinned there blocks installing the npm tool (nownabe/workflows#251).
+        run: |
+          version=$(yq -p toml '.tools."npm:oxlint" // ""' mise.toml 2>/dev/null || true)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || version=${TOOL##*@}
+          printf 'Running oxlint@%s\n' "$version"
+          npx --yes "oxlint@$version"
