@@ -1,5 +1,27 @@
 # Changelog
 
+## [2.2.1](https://github.com/nownabe/workflows/compare/v2.2.0...v2.2.1) (2026-12-12)
+
+
+### Dependencies
+
+* update dependency renovate to v45.10.0 ([#501](https://github.com/nownabe/workflows/issues/501)) ([8ef7093](https://github.com/nownabe/workflows/commit/8ef709329492c115c299a41dad4e2f1de4b23a9c))
+* update dependency renovate to v45.11.2 ([#502](https://github.com/nownabe/workflows/issues/502)) ([9250681](https://github.com/nownabe/workflows/commit/92506816cb27d5b7b633f8f2dd64c15b982b57e8))
+* update dependency renovate to v45.12.1 ([#505](https://github.com/nownabe/workflows/issues/505)) ([80c9c1e](https://github.com/nownabe/workflows/commit/80c9c1e3b61eb1ccb8cfc2d6b89cbee95c7dc724))
+* update dependency renovate to v45.14.1 ([#508](https://github.com/nownabe/workflows/issues/508)) ([5a76659](https://github.com/nownabe/workflows/commit/5a7665929bd6b62d66d0518c4987ecc9c0d1b6ee))
+* update dependency renovate to v45.15.3 ([#512](https://github.com/nownabe/workflows/issues/512)) ([ad4f333](https://github.com/nownabe/workflows/commit/ad4f33332433622c396b108419bf56afc795afa7))
+* update dependency renovate to v45.16.0 ([#513](https://github.com/nownabe/workflows/issues/513)) ([ecd3719](https://github.com/nownabe/workflows/commit/ecd37191e2fd489a65c18eea771c96ef53980c82))
+* update dependency renovate to v45.16.1 ([#514](https://github.com/nownabe/workflows/issues/514)) ([d80f122](https://github.com/nownabe/workflows/commit/d80f12227c854e6d7e4c63c882e76462ffe1fcd0))
+* update dependency renovate to v45.16.3 ([#516](https://github.com/nownabe/workflows/issues/516)) ([8e863ee](https://github.com/nownabe/workflows/commit/8e863ee5bd7b0b7672a6b422e159199a6589b3cc))
+* update dependency renovate to v45.17.1 ([#517](https://github.com/nownabe/workflows/issues/517)) ([33c3db7](https://github.com/nownabe/workflows/commit/33c3db7e61b0dcf6e80eca381f76c1fc7bca4d9f))
+* update dependency renovate to v45.23.2 ([#521](https://github.com/nownabe/workflows/issues/521)) ([2cd18eb](https://github.com/nownabe/workflows/commit/2cd18eb2a78a802b54e8212539d043673520820e))
+* update dependency renovate to v45.24.7 ([#522](https://github.com/nownabe/workflows/issues/522)) ([2c3418d](https://github.com/nownabe/workflows/commit/2c3418d59504f78605513a17017a6948b7885dd6))
+* update dependency renovate to v45.6.3 ([#492](https://github.com/nownabe/workflows/issues/492)) ([988477a](https://github.com/nownabe/workflows/commit/988477a3fa0d6962c9172e512eebe30ab167854f))
+* update dependency renovate to v45.6.4 ([#495](https://github.com/nownabe/workflows/issues/495)) ([9bf9a78](https://github.com/nownabe/workflows/commit/9bf9a78c7d0b52013a3e22bb52c17c6bfdb099e0))
+* update dependency renovate to v45.6.6 ([#496](https://github.com/nownabe/workflows/issues/496)) ([07205f3](https://github.com/nownabe/workflows/commit/07205f33f46647155f404b268f346bdd207ac713))
+* update dependency renovate to v45.9.0 ([#499](https://github.com/nownabe/workflows/issues/499)) ([385ef11](https://github.com/nownabe/workflows/commit/385ef11990909d9f97ee2ed32cb2b4e4a0c34bc9))
+* update workflow pinned tools ([#520](https://github.com/nownabe/workflows/issues/520)) ([055ebaf](https://github.com/nownabe/workflows/commit/055ebaff3c092bbb7ec60814a8a3317851e892f2))
+
 ## [2.2.0](https://github.com/nownabe/workflows/compare/v2.1.0...v2.2.0) (2026-12-03)
 
 
