@@ -24,7 +24,7 @@ jobs:
       - name: Setup mise
         uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          version: 2026.12.9 # renovate:mise-version
+          version: 2026.12.10 # renovate:mise-version
           install: false
       - name: Check mise.lock covers mise.toml
         # Not `mise install --locked`: a version missing from mise.lock is only a
