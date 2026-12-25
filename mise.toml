@@ -6,8 +6,8 @@
 "aqua:trufflesecurity/trufflehog" = "3.100.2"
 "aqua:nodejs/node" = "24.24.0" # runtime for the npm-backed tools below
 # aqua has native binaries (oxc apps_v) but our pinned mise's baked registry can't resolve them yet, so use npm
-"npm:oxlint" = "1.98.0"
-"npm:oxfmt" = "0.83.0"
+"npm:oxlint" = "1.99.0"
+"npm:oxfmt" = "0.84.0"
 
 [settings]
 lockfile = true
